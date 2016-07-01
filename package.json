@@ -4,7 +4,7 @@
   "description": "A Node.js web application that demonstrates utilizing IBM Blockchain JS to call REST APIs on the blockchain.",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "dependencies": {
     "adm-zip": "0.4.7",
