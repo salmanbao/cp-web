@@ -1,6 +1,5 @@
 **/launchConfigurations
 **/node_modules
-**/.vscode
 **/temp
 **/public/logs/**
 .project
@@ -19,3 +18,4 @@ cc_summaries/*.json
 .tmp
 test.js
 
+config.bat
